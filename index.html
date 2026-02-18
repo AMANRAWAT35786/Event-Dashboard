@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+
+  <div class="container">
+    <h1>Event Dashboard</h1>
+
+    <div class="row">
+      
+      <div class="panel">
+        <h2>Add New Event</h2>
+        <form id="event-form">
+          <label>Event Title:</label>
+          <input type="text" id="ev-title" required>
+
+          <label>Event Date:</label>
+          <input type="date" id="ev-date" required>
+
+          <label>Category:</label>
+          <select id="ev-cat">
+            <option>Personal</option>
+            <option>Work</option>
+            <option>Social</option>
+          </select>
+
+          <label>Description:</label>
+          <textarea id="ev-desc"></textarea>
+
+          <button type="submit">Add Event</button>
+        </form>
+      </div>
+
+      
+      <div class="panel">
+        <h2>My Events</h2>
+        <button id="sample-btn">Add Sample Events</button>
+        <button id="clear-btn">Clear All</button>
+        <div id="event-list">
+          <div class="empty">No events yet</div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="key-demo">
+      <h2>DOM Manipulation Demo</h2>
+      <input type="text" id="key-input" placeholder="Press any key...">
+      <p>You pressed: <span id="key-name">None</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
